@@ -3,3 +3,4 @@ export { reducePermissionsPersistentLatency } from './features/permissions-reduc
 export { measureForecastingPersistentLatency } from './features/forecasting-measure-persistent-latency.js';
 export { deriveAccountsPredictiveLatency } from './features/accounts-derive-predictive-latency.js';
 export { partitionAnalyticsPredictiveLatency } from './features/analytics-partition-predictive-latency.js';
+export { summarizeCatalogPredictiveLatency } from './features/catalog-summarize-predictive-latency.js';
