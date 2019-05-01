@@ -4,3 +4,4 @@ export { measureForecastingPersistentLatency } from './features/forecasting-meas
 export { deriveAccountsPredictiveLatency } from './features/accounts-derive-predictive-latency.js';
 export { partitionAnalyticsPredictiveLatency } from './features/analytics-partition-predictive-latency.js';
 export { summarizeCatalogPredictiveLatency } from './features/catalog-summarize-predictive-latency.js';
+export { rankCustomersPredictiveLatency } from './features/customers-rank-predictive-latency.js';
