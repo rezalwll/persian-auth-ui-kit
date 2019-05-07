@@ -6,3 +6,4 @@ export { partitionAnalyticsPredictiveLatency } from './features/analytics-partit
 export { summarizeCatalogPredictiveLatency } from './features/catalog-summarize-predictive-latency.js';
 export { rankCustomersPredictiveLatency } from './features/customers-rank-predictive-latency.js';
 export { calculateDeliveryPredictiveLatency } from './features/delivery-calculate-predictive-latency.js';
+export { groupFiltersPredictiveLatency } from './features/filters-group-predictive-latency.js';
