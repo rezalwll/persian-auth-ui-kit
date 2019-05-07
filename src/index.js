@@ -5,3 +5,4 @@ export { deriveAccountsPredictiveLatency } from './features/accounts-derive-pred
 export { partitionAnalyticsPredictiveLatency } from './features/analytics-partition-predictive-latency.js';
 export { summarizeCatalogPredictiveLatency } from './features/catalog-summarize-predictive-latency.js';
 export { rankCustomersPredictiveLatency } from './features/customers-rank-predictive-latency.js';
+export { calculateDeliveryPredictiveLatency } from './features/delivery-calculate-predictive-latency.js';
