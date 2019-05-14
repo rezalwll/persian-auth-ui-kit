@@ -8,3 +8,4 @@ export { rankCustomersPredictiveLatency } from './features/customers-rank-predic
 export { calculateDeliveryPredictiveLatency } from './features/delivery-calculate-predictive-latency.js';
 export { groupFiltersPredictiveLatency } from './features/filters-group-predictive-latency.js';
 export { resolveFormsPredictiveLatency } from './features/forms-resolve-predictive-latency.js';
+export { compareFulfillmentPredictiveLatency } from './features/fulfillment-compare-predictive-latency.js';
