@@ -9,3 +9,4 @@ export { calculateDeliveryPredictiveLatency } from './features/delivery-calculat
 export { groupFiltersPredictiveLatency } from './features/filters-group-predictive-latency.js';
 export { resolveFormsPredictiveLatency } from './features/forms-resolve-predictive-latency.js';
 export { compareFulfillmentPredictiveLatency } from './features/fulfillment-compare-predictive-latency.js';
+export { selectLayoutPredictiveLatency } from './features/layout-select-predictive-latency.js';
