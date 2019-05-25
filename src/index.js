@@ -10,3 +10,4 @@ export { groupFiltersPredictiveLatency } from './features/filters-group-predicti
 export { resolveFormsPredictiveLatency } from './features/forms-resolve-predictive-latency.js';
 export { compareFulfillmentPredictiveLatency } from './features/fulfillment-compare-predictive-latency.js';
 export { selectLayoutPredictiveLatency } from './features/layout-select-predictive-latency.js';
+export { estimateNavigationPredictiveLatency } from './features/navigation-estimate-predictive-latency.js';
