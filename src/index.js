@@ -11,3 +11,4 @@ export { resolveFormsPredictiveLatency } from './features/forms-resolve-predicti
 export { compareFulfillmentPredictiveLatency } from './features/fulfillment-compare-predictive-latency.js';
 export { selectLayoutPredictiveLatency } from './features/layout-select-predictive-latency.js';
 export { estimateNavigationPredictiveLatency } from './features/navigation-estimate-predictive-latency.js';
+export { partitionOrdersPredictiveLatency } from './features/orders-partition-predictive-latency.js';
