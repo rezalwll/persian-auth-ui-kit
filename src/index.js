@@ -12,3 +12,4 @@ export { compareFulfillmentPredictiveLatency } from './features/fulfillment-comp
 export { selectLayoutPredictiveLatency } from './features/layout-select-predictive-latency.js';
 export { estimateNavigationPredictiveLatency } from './features/navigation-estimate-predictive-latency.js';
 export { partitionOrdersPredictiveLatency } from './features/orders-partition-predictive-latency.js';
+export { formatProductsPredictiveLatency } from './features/products-format-predictive-latency.js';
