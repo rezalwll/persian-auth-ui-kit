@@ -14,3 +14,4 @@ export { estimateNavigationPredictiveLatency } from './features/navigation-estim
 export { partitionOrdersPredictiveLatency } from './features/orders-partition-predictive-latency.js';
 export { formatProductsPredictiveLatency } from './features/products-format-predictive-latency.js';
 export { rankReportsPredictiveLatency } from './features/reports-rank-predictive-latency.js';
+export { classifyRoutingPredictiveLatency } from './features/routing-classify-predictive-latency.js';
