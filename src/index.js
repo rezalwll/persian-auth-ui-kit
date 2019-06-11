@@ -16,3 +16,4 @@ export { formatProductsPredictiveLatency } from './features/products-format-pred
 export { rankReportsPredictiveLatency } from './features/reports-rank-predictive-latency.js';
 export { classifyRoutingPredictiveLatency } from './features/routing-classify-predictive-latency.js';
 export { indexSearchPredictiveLatency } from './features/search-index-predictive-latency.js';
+export { resolveSessionsPredictiveLatency } from './features/sessions-resolve-predictive-latency.js';
