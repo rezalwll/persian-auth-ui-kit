@@ -19,3 +19,4 @@ export { indexSearchPredictiveLatency } from './features/search-index-predictive
 export { resolveSessionsPredictiveLatency } from './features/sessions-resolve-predictive-latency.js';
 export { deriveSettingsPredictiveLatency } from './features/settings-derive-predictive-latency.js';
 export { normalizeShipmentsPredictiveLatency } from './features/shipments-normalize-predictive-latency.js';
+export { selectStatePredictiveLatency } from './features/state-select-predictive-latency.js';
