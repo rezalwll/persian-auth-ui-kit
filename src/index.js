@@ -21,3 +21,4 @@ export { deriveSettingsPredictiveLatency } from './features/settings-derive-pred
 export { normalizeShipmentsPredictiveLatency } from './features/shipments-normalize-predictive-latency.js';
 export { selectStatePredictiveLatency } from './features/state-select-predictive-latency.js';
 export { filterSuppliersPredictiveLatency } from './features/suppliers-filter-predictive-latency.js';
+export { aggregateTeamsPredictiveLatency } from './features/teams-aggregate-predictive-latency.js';
