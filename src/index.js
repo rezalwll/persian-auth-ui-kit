@@ -23,3 +23,4 @@ export { selectStatePredictiveLatency } from './features/state-select-predictive
 export { filterSuppliersPredictiveLatency } from './features/suppliers-filter-predictive-latency.js';
 export { aggregateTeamsPredictiveLatency } from './features/teams-aggregate-predictive-latency.js';
 export { groupTelemetryPredictiveLatency } from './features/telemetry-group-predictive-latency.js';
+export { reduceValidationPredictiveLatency } from './features/validation-reduce-predictive-latency.js';
