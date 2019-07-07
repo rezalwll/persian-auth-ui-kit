@@ -22,3 +22,4 @@ export { normalizeShipmentsPredictiveLatency } from './features/shipments-normal
 export { selectStatePredictiveLatency } from './features/state-select-predictive-latency.js';
 export { filterSuppliersPredictiveLatency } from './features/suppliers-filter-predictive-latency.js';
 export { aggregateTeamsPredictiveLatency } from './features/teams-aggregate-predictive-latency.js';
+export { groupTelemetryPredictiveLatency } from './features/telemetry-group-predictive-latency.js';
