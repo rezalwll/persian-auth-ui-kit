@@ -24,3 +24,4 @@ export { filterSuppliersPredictiveLatency } from './features/suppliers-filter-pr
 export { aggregateTeamsPredictiveLatency } from './features/teams-aggregate-predictive-latency.js';
 export { groupTelemetryPredictiveLatency } from './features/telemetry-group-predictive-latency.js';
 export { reduceValidationPredictiveLatency } from './features/validation-reduce-predictive-latency.js';
+export { measureWorkspacePredictiveLatency } from './features/workspace-measure-predictive-latency.js';
