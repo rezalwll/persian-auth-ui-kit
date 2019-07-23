@@ -25,3 +25,4 @@ export { aggregateTeamsPredictiveLatency } from './features/teams-aggregate-pred
 export { groupTelemetryPredictiveLatency } from './features/telemetry-group-predictive-latency.js';
 export { reduceValidationPredictiveLatency } from './features/validation-reduce-predictive-latency.js';
 export { measureWorkspacePredictiveLatency } from './features/workspace-measure-predictive-latency.js';
+export { derivePermissionsPredictiveLatency } from './features/permissions-derive-predictive-latency.js';
