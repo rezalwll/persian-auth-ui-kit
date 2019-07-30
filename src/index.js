@@ -26,3 +26,4 @@ export { groupTelemetryPredictiveLatency } from './features/telemetry-group-pred
 export { reduceValidationPredictiveLatency } from './features/validation-reduce-predictive-latency.js';
 export { measureWorkspacePredictiveLatency } from './features/workspace-measure-predictive-latency.js';
 export { derivePermissionsPredictiveLatency } from './features/permissions-derive-predictive-latency.js';
+export { summarizeForecastingPredictiveLatency } from './features/forecasting-summarize-predictive-latency.js';
