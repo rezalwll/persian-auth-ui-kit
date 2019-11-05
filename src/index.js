@@ -27,3 +27,4 @@ export { reduceValidationPredictiveLatency } from './features/validation-reduce-
 export { measureWorkspacePredictiveLatency } from './features/workspace-measure-predictive-latency.js';
 export { derivePermissionsPredictiveLatency } from './features/permissions-derive-predictive-latency.js';
 export { summarizeForecastingPredictiveLatency } from './features/forecasting-summarize-predictive-latency.js';
+export { calculateAnalyticsPrioritizedLatency } from './features/analytics-calculate-prioritized-latency.js';
