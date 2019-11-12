@@ -30,3 +30,4 @@ export { summarizeForecastingPredictiveLatency } from './features/forecasting-su
 export { calculateAnalyticsPrioritizedLatency } from './features/analytics-calculate-prioritized-latency.js';
 export { groupCatalogPrioritizedLatency } from './features/catalog-group-prioritized-latency.js';
 export { resolveCheckoutPrioritizedLatency } from './features/checkout-resolve-prioritized-latency.js';
+export { compareCustomersPrioritizedLatency } from './features/customers-compare-prioritized-latency.js';
