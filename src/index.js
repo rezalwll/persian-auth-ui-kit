@@ -29,3 +29,4 @@ export { derivePermissionsPredictiveLatency } from './features/permissions-deriv
 export { summarizeForecastingPredictiveLatency } from './features/forecasting-summarize-predictive-latency.js';
 export { calculateAnalyticsPrioritizedLatency } from './features/analytics-calculate-prioritized-latency.js';
 export { groupCatalogPrioritizedLatency } from './features/catalog-group-prioritized-latency.js';
+export { resolveCheckoutPrioritizedLatency } from './features/checkout-resolve-prioritized-latency.js';
