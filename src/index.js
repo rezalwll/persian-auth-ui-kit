@@ -32,3 +32,4 @@ export { groupCatalogPrioritizedLatency } from './features/catalog-group-priorit
 export { resolveCheckoutPrioritizedLatency } from './features/checkout-resolve-prioritized-latency.js';
 export { compareCustomersPrioritizedLatency } from './features/customers-compare-prioritized-latency.js';
 export { measureDeliveryPrioritizedLatency } from './features/delivery-measure-prioritized-latency.js';
+export { selectFiltersPrioritizedLatency } from './features/filters-select-prioritized-latency.js';
