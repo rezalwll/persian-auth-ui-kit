@@ -33,3 +33,4 @@ export { resolveCheckoutPrioritizedLatency } from './features/checkout-resolve-p
 export { compareCustomersPrioritizedLatency } from './features/customers-compare-prioritized-latency.js';
 export { measureDeliveryPrioritizedLatency } from './features/delivery-measure-prioritized-latency.js';
 export { selectFiltersPrioritizedLatency } from './features/filters-select-prioritized-latency.js';
+export { estimateFormsPrioritizedLatency } from './features/forms-estimate-prioritized-latency.js';
