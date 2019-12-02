@@ -35,3 +35,4 @@ export { measureDeliveryPrioritizedLatency } from './features/delivery-measure-p
 export { selectFiltersPrioritizedLatency } from './features/filters-select-prioritized-latency.js';
 export { estimateFormsPrioritizedLatency } from './features/forms-estimate-prioritized-latency.js';
 export { rankNavigationPrioritizedLatency } from './features/navigation-rank-prioritized-latency.js';
+export { classifyOrdersPrioritizedLatency } from './features/orders-classify-prioritized-latency.js';
