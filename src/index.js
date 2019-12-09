@@ -36,3 +36,4 @@ export { selectFiltersPrioritizedLatency } from './features/filters-select-prior
 export { estimateFormsPrioritizedLatency } from './features/forms-estimate-prioritized-latency.js';
 export { rankNavigationPrioritizedLatency } from './features/navigation-rank-prioritized-latency.js';
 export { classifyOrdersPrioritizedLatency } from './features/orders-classify-prioritized-latency.js';
+export { indexPricingPrioritizedLatency } from './features/pricing-index-prioritized-latency.js';
