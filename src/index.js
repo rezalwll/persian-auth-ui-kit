@@ -39,3 +39,4 @@ export { classifyOrdersPrioritizedLatency } from './features/orders-classify-pri
 export { indexPricingPrioritizedLatency } from './features/pricing-index-prioritized-latency.js';
 export { resolveProductsPrioritizedLatency } from './features/products-resolve-prioritized-latency.js';
 export { deriveReportsPrioritizedLatency } from './features/reports-derive-prioritized-latency.js';
+export { normalizeRoutingPrioritizedLatency } from './features/routing-normalize-prioritized-latency.js';
