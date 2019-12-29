@@ -42,3 +42,4 @@ export { deriveReportsPrioritizedLatency } from './features/reports-derive-prior
 export { normalizeRoutingPrioritizedLatency } from './features/routing-normalize-prioritized-latency.js';
 export { selectSearchPrioritizedLatency } from './features/search-select-prioritized-latency.js';
 export { prioritizeSettingsPrioritizedLatency } from './features/settings-prioritize-prioritized-latency.js';
+export { aggregateShipmentsPrioritizedLatency } from './features/shipments-aggregate-prioritized-latency.js';
